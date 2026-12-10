@@ -24,6 +24,5 @@ I'm a **Computer Science graduate** from the Federal University of Rondônia (UN
 ### 📫 Let's connect!
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/gabrielly-cristine-ara%C3%BAjo-rodrigues-991b55164/)
-- 💻 [GitHub](https://github.com/gabcrrstt)
 
 **Pronouns:** she/her | ela/dela | ella
