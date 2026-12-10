@@ -15,8 +15,6 @@ I'm a **Computer Science graduate** from the Federal University of Rondônia (UN
 - **Data & AI:** Python, Pandas, NumPy, Scikit-learn
 - **Tools:** Git, GitHub, Docker, Power BI
 
-### 🐍 Contribution Snake
-
 <div align="center">
 
 ![Snake animation](https://github.com/gabcrrstt/gabcrrstt/blob/output/github-contribution-grid-snake.svg)
