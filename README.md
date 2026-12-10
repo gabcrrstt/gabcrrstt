@@ -15,16 +15,6 @@ I'm a **Computer Science graduate** from the Federal University of Rondônia (UN
 - **Data & AI:** Python, Pandas, NumPy, Scikit-learn
 - **Tools:** Git, GitHub, Docker, Power BI
 
-### 📊 GitHub Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=gabcrrstt&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=gabcrrstt&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
 ### 🐍 Contribution Snake
 
 <div align="center">
@@ -35,7 +25,7 @@ I'm a **Computer Science graduate** from the Federal University of Rondônia (UN
 
 ### 📫 Let's connect!
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/gabrielly-cristine-araujo-rodrigues-991b55164/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/gabrielly-cristine-ara%C3%BAjo-rodrigues-991b55164/)
 - 💻 [GitHub](https://github.com/gabcrrstt)
 
 **Pronouns:** she/her | ela/dela | ella
