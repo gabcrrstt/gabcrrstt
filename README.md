@@ -30,7 +30,10 @@ Day to day I build **web scraping and automation** in Python, and I take care of
 - **Observability & tools:** OpenTelemetry, OpenObserve, Docker, Git, GitHub Actions
 
 <div align="center">
-  <img alt="Snake eating my GitHub contribution grid" src="https://raw.githubusercontent.com/gabcrrstt/gabcrrstt/output/github-contribution-grid-snake.svg">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gabcrrstt/gabcrrstt/output/github-contribution-grid-snake-dark.svg">
+    <img alt="Snake eating my GitHub contribution grid" src="https://raw.githubusercontent.com/gabcrrstt/gabcrrstt/output/github-contribution-grid-snake.svg">
+  </picture>
 </div>
 
 ## 📫 Contact
