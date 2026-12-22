@@ -99,17 +99,17 @@ Searches remote and Porto Velho tech jobs from public APIs and feeds twice a day
 
 <h2>▍ open source</h2>
 
+<!-- OSS:START -->
 <table>
-<tr>
-<th align="left"></th>
-<th align="left">project</th>
-<th align="left">contribution</th>
-<th align="center">when</th>
-</tr>
-<tr><td>📰</td><td><a href="https://github.com/okfn-brasil/querido-diario/pull/1619"><b>querido-diario #1619</b></a></td><td>fix the Barra Mansa/RJ scraper, which saved a "download in progress" page instead of 180 official gazettes</td><td align="center"><code>2026-12</code></td></tr>
-<tr><td>📈</td><td><a href="https://github.com/openobserve/openobserve-docs/pull/745"><b>openobserve-docs #745</b></a></td><td>document variables in Markdown and HTML dashboard panels</td><td align="center"><code>2026-12</code></td></tr>
-<tr><td>🔎</td><td><a href="https://github.com/okfn-brasil/querido-diario/issues/1546#issuecomment-7965300932"><b>querido-diario #1546</b></a></td><td>diagnose 90 Campo Grande/MS gazettes stored as a maintenance page</td><td align="center"><code>2026-12</code></td></tr>
+<tr><th align="left">project</th><th align="left">contribution</th><th align="center">status</th><th align="center">when</th></tr>
+<tr><td><a href="https://github.com/pytest-dev/pytest/pull/15713"><b>pytest-dev/pytest #15713</b></a></td><td>doctest: report unknown doctest_optionflags as a usage error</td><td align="center">🟡 open</td><td align="center"><code>2026-12</code></td></tr>
+<tr><td><a href="https://github.com/goul4rt/lgpd-skills/pull/35"><b>goul4rt/lgpd-skills #35</b></a></td><td>feat(lgpd-dsar): versão Python do cálculo de prazos DSAR</td><td align="center">🟡 open</td><td align="center"><code>2026-12</code></td></tr>
+<tr><td><a href="https://github.com/openobserve/openobserve-docs/pull/745"><b>openobserve/openobserve-docs #745</b></a></td><td>docs: explain variables in Markdown and HTML panels</td><td align="center">🟡 open</td><td align="center"><code>2026-12</code></td></tr>
+<tr><td><a href="https://github.com/okfn-brasil/querido-diario/pull/1619"><b>okfn-brasil/querido-diario #1619</b></a></td><td>fix(rj_barra_mansa): baixa um diário por vez para evitar página de transferência em andamento</td><td align="center">🟡 open</td><td align="center"><code>2026-12</code></td></tr>
 </table>
+<!-- OSS:END -->
+
+<sub>updated daily by a GitHub Action from my public pull requests.</sub>
 
 <details>
 <summary><b>📦 coursework &amp; studies</b> &nbsp;<sub>click to unfold</sub></summary>
