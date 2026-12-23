@@ -21,12 +21,40 @@ I write Python scrapers and automations, and I use machine learning to study the
 
 ## 🔭 Featured projects
 
-| | Project | What it does | Built with |
-|---|---|---|---|
-| 🔥 | [**Wildfire forecasting in Rondônia**](https://github.com/gabcrrstt/TCC-QUEIMADAS) | Undergraduate thesis. Predicts daily fire hotspots in Porto Velho from INPE data (2015–2025). The Random Forest model reached **R² 0.79**. | Python, Pandas, scikit-learn |
-| 🦴 | [**Fragility fracture diagnosis**](https://github.com/gabcrrstt/Auxilio-ao-diagnostico-de-fraturas-por-fragilidade-ossea-lombar-usando-aprendizado-de-maquina) | PIBIC research at UNIR. Machine learning to support the diagnosis of lumbar fragility fractures. | Python, machine learning |
-| 📊 | [**ENADE 2023 dashboard**](https://github.com/gabcrrstt/enade-dashboard) | Interactive dashboard of Brazil's higher-education quality scores, filterable by state. | Dash, Plotly, Pandas |
-| 💼 | **vagas-bot** *(private)* | Finds tech jobs twice a day on GitHub Actions and emails me a summary. | Python, GitHub Actions |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/gabcrrstt/TCC-QUEIMADAS"><img src="assets/covers/tcc-queimadas.png" alt="Wildfire forecasting in Rondônia: R² 0.788, MAE 112.9, Random Forest"/></a>
+<b>🔥 Wildfire forecasting in Rondônia</b><br/>
+<sub>Undergraduate thesis. Predicts daily fire hotspots in Porto Velho from INPE data. Python, Pandas, scikit-learn.</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/gabcrrstt/Auxilio-ao-diagnostico-de-fraturas-por-fragilidade-ossea-lombar-usando-aprendizado-de-maquina"><img src="assets/covers/fracture-segmentation.png" alt="Spine fracture segmentation: 9 methods compared, FastCleverSeg2 87.5% accuracy"/></a>
+<b>🦴 Spine fracture segmentation</b><br/>
+<sub>PIBIC research. Compares 9 semi-automatic methods that segment vertebrae on lumbar MRI. Python, scikit-learn.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/gabcrrstt/enade-dashboard"><img src="assets/covers/enade-dashboard.png" alt="Screenshot of the ENADE 2023 dashboard"/></a>
+<b>📊 ENADE 2023 dashboard</b><br/>
+<sub>Brazil's higher-education quality scores, filterable by state. Dash, Plotly, Pandas.</sub>
+</td>
+<td width="50%" valign="top">
+<img src="assets/covers/vagas-bot.png" alt="vagas-bot pipeline: GitHub Actions, collect, filter, email"/>
+<b>💼 vagas-bot</b> <sub>(private)</sub><br/>
+<sub>Finds tech jobs twice a day on GitHub Actions and emails me a summary. Python.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/gabcrrstt/task-management-api"><img src="assets/covers/task-management-api.png" alt="Task management API endpoints"/></a>
+<b>✅ Task management API</b><br/>
+<sub>REST API for tasks, with filtering by title and status. NestJS, TypeScript.</sub>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
+</table>
 
 ## 🤝 Open source contributions
 
