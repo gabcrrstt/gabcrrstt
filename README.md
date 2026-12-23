@@ -5,6 +5,7 @@
 **Software developer from Porto Velho, in the Brazilian Amazon 🌳**<br/>
 I write Python scrapers and automations, and I use machine learning to study the forest I live in.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-gabcrrstt.github.io-0b3d2e?style=for-the-badge)](https://gabcrrstt.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-2e8b57?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabrielly-cristine-ara%C3%BAjo-rodrigues-991b55164/)
 ![Porto Velho](https://img.shields.io/badge/Porto_Velho-RO-0b3d2e?style=for-the-badge)
 ![she/her](https://img.shields.io/badge/she%2Fher-ela%2Fdela-0b3d2e?style=for-the-badge)
@@ -26,7 +27,7 @@ I write Python scrapers and automations, and I use machine learning to study the
 <td width="50%" valign="top">
 <a href="https://github.com/gabcrrstt/TCC-QUEIMADAS"><img src="assets/covers/tcc-queimadas.png" alt="Wildfire forecasting in Rondônia: R² 0.788, MAE 112.9, Random Forest"/></a>
 <b>🔥 Wildfire forecasting in Rondônia</b><br/>
-<sub>Undergraduate thesis. Predicts daily fire hotspots in Porto Velho from INPE data. Python, Pandas, scikit-learn.</sub>
+<sub>Undergraduate thesis. Predicts daily fire hotspots in Porto Velho from INPE data. Python, Pandas, scikit-learn. <a href="https://gabcrrstt.github.io/queimadas/">▶ Live demo</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/gabcrrstt/Auxilio-ao-diagnostico-de-fraturas-por-fragilidade-ossea-lombar-usando-aprendizado-de-maquina"><img src="assets/covers/fracture-segmentation.png" alt="Spine fracture segmentation: 9 methods compared, FastCleverSeg2 87.5% accuracy"/></a>
