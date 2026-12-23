@@ -25,35 +25,39 @@ I write Python scrapers and automations, and I use machine learning to study the
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://gabcrrstt.github.io/alerta-queimadas/"><img src="assets/covers/alerta-queimadas.png" alt="Alerta de Queimadas: next-day hotspot forecast, mean error 63.0 vs 67.4 for the simple rule"/></a>
+<b>🚨 Alerta de Queimadas</b> <sub>(live · updates every day)</sub><br/>
+<sub>Forecasts tomorrow's fire hotspots in Porto Velho from INPE data, on GitHub Actions. Python, scikit-learn, pytest. <a href="https://gabcrrstt.github.io/alerta-queimadas/">▶ Today's forecast</a> · <a href="https://github.com/gabcrrstt/alerta-queimadas">code</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://github.com/gabcrrstt/TCC-QUEIMADAS"><img src="assets/covers/tcc-queimadas.png" alt="Wildfire forecasting in Rondônia: R² 0.788, MAE 112.9, Random Forest"/></a>
 <b>🔥 Wildfire forecasting in Rondônia</b><br/>
 <sub>Undergraduate thesis. Predicts daily fire hotspots in Porto Velho from INPE data. Python, Pandas, scikit-learn. <a href="https://gabcrrstt.github.io/queimadas/">▶ Live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/gabcrrstt/Auxilio-ao-diagnostico-de-fraturas-por-fragilidade-ossea-lombar-usando-aprendizado-de-maquina"><img src="assets/covers/fracture-segmentation.png" alt="Spine fracture segmentation: 9 methods compared, FastCleverSeg2 87.5% accuracy"/></a>
 <b>🦴 Spine fracture segmentation</b><br/>
 <sub>PIBIC research. Compares 9 semi-automatic methods that segment vertebrae on lumbar MRI. Python, scikit-learn.</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/gabcrrstt/enade-dashboard"><img src="assets/covers/enade-dashboard.png" alt="Screenshot of the ENADE 2023 dashboard"/></a>
 <b>📊 ENADE 2023 dashboard</b><br/>
 <sub>Brazil's higher-education quality scores, filterable by state. Dash, Plotly, Pandas.</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <img src="assets/covers/vagas-bot.png" alt="vagas-bot pipeline: GitHub Actions, collect, filter, email"/>
 <b>💼 vagas-bot</b> <sub>(private)</sub><br/>
 <sub>Finds tech jobs twice a day on GitHub Actions and emails me a summary. Python.</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/gabcrrstt/task-management-api"><img src="assets/covers/task-management-api.png" alt="Task management API endpoints"/></a>
 <b>✅ Task management API</b><br/>
 <sub>REST API for tasks, with filtering by title and status. NestJS, TypeScript.</sub>
 </td>
-<td width="50%" valign="top"></td>
 </tr>
 </table>
 
