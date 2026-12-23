@@ -51,7 +51,7 @@ I write Python scrapers and automations, and I use machine learning to study the
 <td width="50%" valign="top">
 <img src="assets/covers/vagas-bot.png" alt="vagas-bot pipeline: GitHub Actions, collect, filter, email"/>
 <b>💼 vagas-bot</b> <sub>(private)</sub><br/>
-<sub>Finds tech jobs twice a day on GitHub Actions and emails me a summary. Python.</sub>
+<sub>Finds tech jobs 4 times a day on GitHub Actions and emails me a summary. Python.</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/gabcrrstt/task-management-api"><img src="assets/covers/task-management-api.png" alt="Task management API endpoints"/></a>

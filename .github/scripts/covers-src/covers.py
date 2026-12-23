@@ -128,16 +128,16 @@ save(fig, "enade-dashboard.png")
 # 4. vagas-bot: pipeline diagram
 fig = base(
     "vagas-bot",
-    "Finds tech jobs twice a day on GitHub Actions\nand emails me a summary.",
-    [("runs", "2× a day"), ("job sources", "5"), ("cost", "free")],
+    "Finds tech jobs 4 times a day on GitHub Actions\nand emails me a summary.",
+    [("runs", "4× a day"), ("job sources", "5"), ("cost", "free")],
     "Automation · private repo",
 )
 card = panel(fig)
 steps = [
-    ("GitHub Actions", "cron, twice a day"),
+    ("GitHub Actions", "cron, 4 times a day"),
     ("Collect", "Remotive · Gupy · Adzuna\nJooble · RSS feeds"),
     ("Filter", "stack words · remote or\nPorto Velho · already seen"),
-    ("Email", "daily summary\n(dry run first)"),
+    ("Email", "summary each run\n(dry run first)"),
 ]
 for k, (head, body) in enumerate(steps):
     y = 0.80 - k * 0.22
