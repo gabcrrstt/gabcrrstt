@@ -30,54 +30,69 @@ I write Python scrapers and automations, and I use machine learning to study the
 <sub>Forecasts tomorrow's fire hotspots in Porto Velho from INPE data, on GitHub Actions. Python, scikit-learn, pytest. <a href="https://gabcrrstt.github.io/alerta-queimadas/">▶ Today's forecast</a> · <a href="https://github.com/gabcrrstt/alerta-queimadas">code</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://gabcrrstt.github.io/radar-licitacoes-ro/"><img src="assets/covers/radar-licitacoes-ro.png" alt="Rondônia procurement radar"/></a>
+<b>🏛️ Radar de Licitações RO</b> <sub>(live · real data)</sub><br/>
+<sub>Daily radar of Rondônia's public purchases from the PNCP API, sorted by business branch for small businesses, with RSS feeds. Python, GitHub Actions. <a href="https://gabcrrstt.github.io/radar-licitacoes-ro/">▶ Live</a> · <a href="https://github.com/gabcrrstt/radar-licitacoes-ro">code</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://gabcrrstt.github.io/da-pra-sair-hoje/"><img src="assets/covers/da-pra-sair-hoje.png" alt="Air quality in Rondônia"/></a>
+<b>🌫️ Dá pra sair hoje?</b> <sub>(live · real data)</sub><br/>
+<sub>Air quality and smoke for Rondônia's 52 cities every 3 hours (Open-Meteo CAMS + INPE), with health advice by CONAMA 506/2024 and WHO 2021. <a href="https://gabcrrstt.github.io/da-pra-sair-hoje/">▶ Live</a> · <a href="https://github.com/gabcrrstt/da-pra-sair-hoje">code</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://gabcrrstt.github.io/combustivel-ro/"><img src="assets/covers/combustivel-ro.png" alt="Fuel prices in Rondônia"/></a>
+<b>⛽ Combustível RO</b> <sub>(live · real data)</sub><br/>
+<sub>Cheapest fuel by station and city from the ANP weekly survey, week-over-week change, 214-week history and a petrol-or-ethanol calculator. <a href="https://gabcrrstt.github.io/combustivel-ro/">▶ Live</a> · <a href="https://github.com/gabcrrstt/combustivel-ro">code</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://gabcrrstt.github.io/frota-aberta/"><img src="assets/covers/frota-aberta.png" alt="Frota Aberta dashboard: fuel spending per month and km per vehicle"/></a>
 <b>🚗 Frota Aberta</b> <sub>(full-stack)</sub><br/>
 <sub>Fleet management: JWT roles, trip approval flow, fuel dashboard. React, Node.js, TypeScript, PostgreSQL, Docker. <a href="https://gabcrrstt.github.io/frota-aberta/">▶ Demo</a> · <a href="https://github.com/gabcrrstt/frota-aberta">code</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/gabcrrstt/observabilidade-robos"><img src="assets/covers/observabilidade-robos.png" alt="OpenObserve dashboard for Python bots"/></a>
 <b>📡 Observabilidade para robôs</b><br/>
 <sub>Starter kit: Python bot with OpenTelemetry traces, metrics and logs into OpenObserve, ready dashboard and alert, all in docker compose. <a href="https://github.com/gabcrrstt/observabilidade-robos">code</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://gabcrrstt.github.io/chatbot-upa/"><img src="assets/covers/chatbot-upa.png" alt="Chatbot for an emergency care unit"/></a>
 <b>💬 Chatbot UPA</b><br/>
 <sub>Accessible chatbot for a fictional emergency unit: doctors on duty, waiting time, request flow with protocol. TypeScript, React, 59 tests. <a href="https://gabcrrstt.github.io/chatbot-upa/">▶ Demo</a> · <a href="https://github.com/gabcrrstt/chatbot-upa">code</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/gabcrrstt/TCC-QUEIMADAS"><img src="assets/covers/tcc-queimadas.png" alt="Wildfire forecasting in Rondônia: R² 0.788, MAE 112.9, Random Forest"/></a>
 <b>🔥 Wildfire forecasting in Rondônia</b><br/>
 <sub>Undergraduate thesis. Predicts daily fire hotspots in Porto Velho from INPE data. Python, Pandas, scikit-learn. <a href="https://gabcrrstt.github.io/queimadas/">▶ Live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/gabcrrstt/Auxilio-ao-diagnostico-de-fraturas-por-fragilidade-ossea-lombar-usando-aprendizado-de-maquina"><img src="assets/covers/fracture-segmentation.png" alt="Spine fracture segmentation: 9 methods compared, FastCleverSeg2 87.5% accuracy"/></a>
 <b>🦴 Spine fracture segmentation</b><br/>
 <sub>PIBIC research. Compares 9 semi-automatic methods that segment vertebrae on lumbar MRI. Python, scikit-learn.</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/gabcrrstt/enade-dashboard"><img src="assets/covers/enade-dashboard.png" alt="Screenshot of the ENADE 2023 dashboard"/></a>
 <b>📊 ENADE 2023 dashboard</b><br/>
 <sub>Brazil's higher-education quality scores, filterable by state. Dash, Plotly, Pandas.</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <img src="assets/covers/vagas-bot.png" alt="vagas-bot pipeline: GitHub Actions, collect, filter, email"/>
 <b>💼 vagas-bot</b> <sub>(private)</sub><br/>
 <sub>Finds tech jobs 4 times a day on GitHub Actions and emails me a summary. Python.</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/gabcrrstt/task-management-api"><img src="assets/covers/task-management-api.png" alt="Task management API endpoints"/></a>
 <b>✅ Task management API</b><br/>
 <sub>REST API for tasks, with filtering by title and status. NestJS, TypeScript.</sub>
-</td>
-<td width="50%" valign="top">
 </td>
 </tr>
 </table>
