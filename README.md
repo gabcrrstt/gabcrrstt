@@ -102,6 +102,7 @@ I write Python scrapers and automations, and I use machine learning to study the
 <!-- OSS:START -->
 <table>
 <tr><th align="left">project</th><th align="left">contribution</th><th align="center">status</th><th align="center">when</th></tr>
+<tr><td><a href="https://github.com/goul4rt/lgpd-skills/pull/41"><b>goul4rt/lgpd-skills #41</b></a></td><td>test(lgpd-dsar): tabela de paridade compartilhada TS/Python</td><td align="center">🟡 open</td><td align="center"><code>2026-12</code></td></tr>
 <tr><td><a href="https://github.com/openobserve/openobserve-docs/pull/746"><b>openobserve/openobserve-docs #746</b></a></td><td>docs: document the background color option of metric charts</td><td align="center">🟡 open</td><td align="center"><code>2026-12</code></td></tr>
 <tr><td><a href="https://github.com/pytest-dev/pytest/pull/15713"><b>pytest-dev/pytest #15713</b></a></td><td>doctest: report unknown doctest_optionflags as a usage error</td><td align="center">🟡 open</td><td align="center"><code>2026-12</code></td></tr>
 <tr><td><a href="https://github.com/goul4rt/lgpd-skills/pull/35"><b>goul4rt/lgpd-skills #35</b></a></td><td>feat(lgpd-dsar): versão Python do cálculo de prazos DSAR</td><td align="center">✅ merged</td><td align="center"><code>2026-12</code></td></tr>
